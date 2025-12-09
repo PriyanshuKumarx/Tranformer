@@ -169,13 +169,3 @@ If you use Dream checkpoints:
 
 ---
 
-## 💬 Support
-
-If you want:
-
-- a Gradio UI  
-- a cleaner inference wrapper  
-- visualization of diffusion steps  
-- a simplified theory PDF  
-
-Ask anytime — I can build it for you.
